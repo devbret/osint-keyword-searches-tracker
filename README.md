@@ -36,7 +36,7 @@ Below are the prerequisite programs and setup steps for operating this software 
 
 7. Install the needed dependencies: `pip install -r requirements.txt`
 
-8. Run the primary script: `python3 app.py`
+8. Run the primary script: `python3 python/app.py`
 
 9. Access the frontend in a browser: `http://localhost:5501`
 
